@@ -6,10 +6,9 @@ I contribute to [Prettier](https://github.com/prettier/prettier) and build Lua t
 
 ## Featured projects
 
-| Project                                          | Description                                                      |
-| ------------------------------------------------ | ---------------------------------------------------------------- |
-| [tdsmacro](https://github.com/arson121/tdsmacro) | Lua strategy runner with a short-form strategy compatibility API |
-| [tds](https://github.com/arson121/tds)           | TDS strategy collection                                          |
+| Project                                | Description             |
+| -------------------------------------- | ----------------------- |
+| [tds](https://github.com/arson121/tds) | TDS strategy collection |
 
 ## Toolbox
 
