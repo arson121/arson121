@@ -2,13 +2,14 @@
 
 Open-source contributor and builder.
 
-I contribute to [Prettier](https://github.com/prettier/prettier) and build Lua tooling and strategy automation projects.
+I contribute to [Prettier](https://github.com/prettier/prettier) and build open-source developer tools and Lua projects.
 
 ## Featured projects
 
-| Project                                | Description             |
-| -------------------------------------- | ----------------------- |
-| [tds](https://github.com/arson121/tds) | TDS strategy collection |
+| Project                                            | Description                                                                          |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| [envdoc-js](https://github.com/arson121/envdoc-js) | CLI that scans JS/TS code for environment variables and keeps `.env.example` in sync |
+| [tds](https://github.com/arson121/tds)             | TDS strategy collection                                                              |
 
 ## Toolbox
 
