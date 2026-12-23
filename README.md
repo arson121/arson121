@@ -9,7 +9,6 @@ I contribute to [Prettier](https://github.com/prettier/prettier) and build open-
 | Project                                            | Description                                                                          |
 | -------------------------------------------------- | ------------------------------------------------------------------------------------ |
 | [envdoc-js](https://github.com/arson121/envdoc-js) | CLI that scans JS/TS code for environment variables and keeps `.env.example` in sync |
-| [tds](https://github.com/arson121/tds)             | TDS strategy collection                                                              |
 
 ## Toolbox
 
