@@ -1,8 +1,6 @@
 # Arson
 
-Open-source contributor and builder.
-
-I contribute to [Prettier](https://github.com/prettier/prettier) and [Lightpanda](https://github.com/lightpanda-io/browser), and build open-source developer tools in JavaScript, TypeScript, and Zig.
+Open-source developer building tools in JavaScript, TypeScript, and Zig.
 
 ## Featured projects
 
@@ -23,5 +21,4 @@ I contribute to [Prettier](https://github.com/prettier/prettier) and [Lightpanda
 
 ## Contributions
 
-- Fixed Markdown reference labels losing character references and backslash escapes in [Prettier #20864](https://github.com/prettier/prettier/pull/20864)
-- Bundled Mozilla CA certificates so Lightpanda verifies TLS consistently on platforms with sparse system trust stores in [Lightpanda #5386](https://github.com/lightpanda-io/browser/pull/5386)
+- [Prettier #20864](https://github.com/prettier/prettier/pull/20864) — Preserve original text in Markdown reference labels
